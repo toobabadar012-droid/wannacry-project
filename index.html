@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>WannaCry & AI Prevention</title>
+  <meta name="description" content="A deep dive into the 2017 WannaCry ransomware attack and how modern AI is preventing ransomware today." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-container">
+      <div class="nav-logo">
+        <div class="logo-box">
+          <svg viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+        </div>
+        <span class="nav-title">WannaCry & AI Prevention</span>
+      </div>
+      <div class="nav-links" id="navLinks">
+        <button class="nav-link active" data-section="intro">Introduction</button>
+        <button class="nav-link" data-section="case-study">Case Study</button>
+        <button class="nav-link" data-section="working">How It Works</button>
+        <button class="nav-link" data-section="impact">Impact</button>
+        <button class="nav-link" data-section="prevention">Prevention</button>
+        <button class="nav-link" data-section="ai-model">AI Model</button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero-overlay"></div>
+    <div class="hero-grid"></div>
+    <div class="hero-content">
+      <div class="hero-badge">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="12" height="12"><path d="M12 9v4M12 17h.01M10.29 3.86L1.82 18a2 2 0 001.71 3h16.94a2 2 0 001.71-3L13.71 3.86a2 2 0 00-3.42 0z"/></svg>
+        Cybersecurity Case Study — 2017
+      </div>
+      <h1 class="hero-title">Wanna<span class="accent">Cry</span></h1>
+      <p class="hero-subtitle">The Ransomware That Changed Cybersecurity Forever</p>
+      <p class="hero-description">A deep dive into the 2017 WannaCry attack — how it spread, who it hurt, and how modern AI is now leading the fight against ransomware.</p>
+      <div class="hero-buttons">
+        <button class="btn btn-primary" onclick="scrollToSection('intro')">Explore the Attack</button>
+        <button class="btn btn-secondary" onclick="scrollToSection('ai-model')">See AI Prevention</button>
+      </div>
+    </div>
+    <button class="scroll-down" onclick="scrollToSection('intro')" aria-label="Scroll down">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="24" height="24"><polyline points="6 9 12 15 18 9"/></svg>
+    </button>
+  </section>
+
+  <!-- INTRODUCTION -->
+  <section id="intro" class="section">
+    <div class="container">
+      <div class="intro-grid">
+        <div>
+          <span class="section-tag">Introduction</span>
+          <h2 class="section-title">What is Ransomware?</h2>
+          <p class="text-body">Ransomware is a type of malicious software that encrypts a victim's files, rendering them inaccessible. The attacker then demands a ransom payment — usually in cryptocurrency — in exchange for the decryption key.</p>
+          <p class="text-body">WannaCry, also known as WannaCrypt or WCry, was one of the most devastating ransomware attacks in history. It combined a powerful encryption payload with a self-propagating worm mechanism, allowing it to spread across networks at unprecedented speed.</p>
+          <p class="text-body">Unlike traditional ransomware that relied on user interaction (such as opening an email attachment), WannaCry exploited a critical vulnerability in Windows networking — meaning computers could be infected with zero user interaction required.</p>
+        </div>
+        <div class="feature-grid">
+          <div class="feature-card feature-red">
+            <svg class="feature-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0110 0v4"/></svg>
+            <h3>Encrypts Files</h3>
+            <p>AES-128 encryption locks all user files with extensions like .docx, .pdf, .jpg</p>
+          </div>
+          <div class="feature-card feature-orange">
+            <svg class="feature-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg>
+            <h3>Self-Spreading</h3>
+            <p>Worm component auto-spreads across vulnerable machines on the same network</p>
+          </div>
+          <div class="feature-card feature-blue">
+            <svg class="feature-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15.3 15.3 0 010 20M12 2a15.3 15.3 0 000 20"/></svg>
+            <h3>Global Reach</h3>
+            <p>Hit 150+ countries and over 230,000 computers in just days</p>
+          </div>
+          <div class="feature-card feature-yellow">
+            <svg class="feature-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M10.29 3.86L1.82 18a2 2 0 001.71 3h16.94a2 2 0 001.71-3L13.71 3.86a2 2 0 00-3.42 0zM12 9v4M12 17h.01"/></svg>
+            <h3>Ransom Demand</h3>
+            <p>Demanded $300–$600 in Bitcoin per infected machine with escalating deadlines</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CASE STUDY -->
+  <section id="case-study" class="section section-alt">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Case Study</span>
+        <h2 class="section-title">The WannaCry Attack of 2017</h2>
+        <p class="text-body">In May 2017, WannaCry swept across the globe in what became one of the most damaging cyberattacks ever recorded. Here is a timeline of how events unfolded.</p>
+      </div>
+      <div class="timeline" id="timelineContainer"></div>
+    </div>
+  </section>
+
+  <!-- HOW IT WORKS -->
+  <section id="working" class="section">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">How It Works</span>
+        <h2 class="section-title">Anatomy of the Attack</h2>
+        <p class="text-body">WannaCry was unusual in combining a crypto-ransomware payload with a network worm. Understanding each stage reveals why it was so effective.</p>
+      </div>
+      <div class="steps" id="stepsContainer"></div>
+    </div>
+  </section>
+
+  <!-- IMPACT -->
+  <section id="impact" class="section section-alt">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Impact</span>
+        <h2 class="section-title">Global Damage at Scale</h2>
+        <p class="text-body">The WannaCry attack caused disruptions across critical infrastructure worldwide within just 24 hours, demonstrating how a single exploit could cascade into a global crisis.</p>
+      </div>
+      <div class="stats-grid" id="statsGrid"></div>
+      <h3 class="subheading">Sectors Affected</h3>
+      <div class="sectors-grid" id="sectorsGrid"></div>
+    </div>
+  </section>
+
+  <!-- PREVENTION -->
+  <section id="prevention" class="section">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Prevention</span>
+        <h2 class="section-title">How to Defend Against Ransomware</h2>
+        <p class="text-body">WannaCry was largely preventable. Most infected systems had not applied a patch Microsoft released two months earlier. Strong preventive practices dramatically reduce ransomware risk.</p>
+      </div>
+      <div class="prevention-grid" id="preventionGrid"></div>
+      <div class="warning-card">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="20" height="20"><path d="M10.29 3.86L1.82 18a2 2 0 001.71 3h16.94a2 2 0 001.71-3L13.71 3.86a2 2 0 00-3.42 0zM12 9v4M12 17h.01"/></svg>
+        <div>
+          <h4>The Ransomware Response Dilemma</h4>
+          <p>Law enforcement agencies (FBI, CISA, Europol) strongly advise <strong>against paying ransoms</strong>. Payment funds criminal organizations, does not guarantee key delivery, and marks you as a willing payer — increasing the chance of repeat attacks. Prevention and backups are the only reliable defenses.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- AI MODEL -->
+  <section id="ai-model" class="section section-alt">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">AI Model</span>
+        <h2 class="section-title">AI-Powered Ransomware Prevention</h2>
+        <p class="text-body">Modern AI and machine learning have transformed how organizations detect and respond to ransomware. Where signature-based antivirus fails against novel threats, behavioral AI excels.</p>
+      </div>
+      <div class="capabilities-grid" id="capabilitiesGrid"></div>
+      <h3 class="subheading">How an AI Detection Pipeline Works</h3>
+      <div class="pipeline" id="pipelineContainer"></div>
+      <div class="ai-comparison">
+        <div class="card">
+          <h4 class="card-title">AI vs. Traditional Antivirus</h4>
+          <div class="table-wrapper">
+            <table>
+              <thead><tr><th>Capability</th><th>Signature AV</th><th>AI-Based</th></tr></thead>
+              <tbody id="aiTableBody"></tbody>
+            </table>
+          </div>
+        </div>
+        <div class="card">
+          <h4 class="card-title">Key AI Tools & Frameworks</h4>
+          <ul class="tools-list" id="toolsList"></ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="footer-container">
+      <div class="footer-logo">
+        <div class="logo-box small">
+          <svg viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+        </div>
+        <span>WannaCry & AI Prevention</span>
+      </div>
+      <p>An educational resource on cybersecurity history and modern AI defenses. For informational purposes only.</p>
+      <p class="footer-date">2017 – Present</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
